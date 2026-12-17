@@ -7,7 +7,7 @@
 - Filière : MIAGE L3
 - Groupe : GROUPE 2
 - GitHub : https://github.com/kouassijohann-23
-- Dépôt : À ajouter après la création du dépôt GitHub
+- Dépôt : https://github.com/kouassijohann-23/boutique-flutter
 
 ## Projet
 
